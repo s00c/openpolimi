@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-11-30T11:51:11+00:00.
+Last successful document sync: 2026-11-30T12:24:37+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -71,10 +71,10 @@ Searchable material: 10 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-11-24 — FAI2026-18-Planning-Amigoni | 36 | 36 | 138 / 144 | 0 | 6 | 2026-11-24 16:33:54 |
+| Course | 2026-11-24 — FAI2026-18-Planning-Amigoni | 36 | 36 | 140 / 146 | 0 | 6 | 2026-11-30 12:22:55 |
 | Unassigned | 2026-11-24 — FAI2026-18-Planning-Amigoni | 36 | 36 | 72 / 72 | 0 | 0 | 2026-11-24 16:33:54 |
 
-Searchable material: 30 PDFs; 36 assignments.
+Searchable material: 32 PDFs; 36 assignments.
 
 ## 056892 — data mining · 2026-27
 
@@ -131,7 +131,7 @@ Searchable material: 4 PDFs; 3 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-11-12 — E05 - Cassandra e Redis | 16 | 16 | 99 / 125 | 0 | 26 | 2026-11-26 05:12:57 |
+| Course | 2026-11-12 — E05 - Cassandra e Redis | 16 | 16 | 99 / 125 | 0 | 26 | 2026-11-30 12:23:30 |
 | Unassigned | 2026-11-12 — E05 - Cassandra e Redis | 16 | 16 | 32 / 32 | 0 | 0 | 2026-11-18 11:16:58 |
 
 Searchable material: 55 PDFs; 12 assignments.
@@ -173,7 +173,7 @@ Searchable material: 0 PDFs; 11 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-11-25 — Federico Malucelli's Personal Room-20261125 1105-1 | 22 | 22 | 131 / 181 | 0 | 50 | 2026-11-26 08:58:56 |
+| Course | 2026-11-25 — Federico Malucelli's Personal Room-20261125 1105-1 | 22 | 22 | 131 / 186 | 0 | 55 | 2026-11-30 12:23:47 |
 | Unassigned | 2026-11-25 — Federico Malucelli's Personal Room-20261125 1105-1 | 22 | 22 | 44 / 44 | 0 | 0 | 2026-11-26 08:58:56 |
 
 Searchable material: 59 PDFs; 28 assignments.
