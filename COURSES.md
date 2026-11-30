@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-11-30T12:45:34+00:00.
+Last successful document sync: 2026-11-30T13:05:45+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -71,8 +71,8 @@ Searchable material: 10 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-11-24 — FAI2026-18-Planning-Amigoni | 36 | 36 | 140 / 146 | 0 | 6 | 2026-11-30 12:22:55 |
-| Unassigned | 2026-11-24 — FAI2026-18-Planning-Amigoni | 36 | 36 | 72 / 72 | 0 | 0 | 2026-11-24 16:33:54 |
+| Course | 2026-11-27 — FAI2026-19-PlanningAlgorithms-Amigoni | 37 | 37 | 142 / 148 | 0 | 6 | 2026-11-30 13:02:08 |
+| Unassigned | 2026-11-27 — FAI2026-19-PlanningAlgorithms-Amigoni | 37 | 37 | 74 / 74 | 0 | 0 | 2026-11-30 13:02:08 |
 
 Searchable material: 32 PDFs; 36 assignments.
 
