@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-11-30T12:24:37+00:00.
+Last successful document sync: 2026-11-30T12:45:34+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -191,8 +191,8 @@ Searchable material: 18 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-11-24 — TCS-2026-11-24-Frigeri Computability  Rice theorem and reductions | 18 | 18 | 68 / 87 | 0 | 19 | 2026-11-25 12:34:00 |
-| Unassigned | 2026-11-24 — TCS-2026-11-24-Frigeri Computability  Rice theorem and reductions | 18 | 18 | 36 / 36 | 0 | 0 | 2026-11-25 12:34:00 |
+| Course | 2026-11-26 — TCS20261126 | 19 | 19 | 70 / 89 | 0 | 19 | 2026-11-30 12:43:04 |
+| Unassigned | 2026-11-26 — TCS20261126 | 19 | 19 | 38 / 38 | 0 | 0 | 2026-11-30 12:43:04 |
 
 Searchable material: 26 PDFs; 6 assignments.
 
