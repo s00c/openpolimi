@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-01T08:06:18+00:00.
+Last successful document sync: 2026-12-01T09:08:55+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -131,7 +131,7 @@ Searchable material: 4 PDFs; 3 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-11-12 — E05 - Cassandra e Redis | 16 | 16 | 99 / 125 | 0 | 26 | 2026-12-01 08:05:23 |
+| Course | 2026-11-12 — E05 - Cassandra e Redis | 16 | 16 | 99 / 125 | 0 | 26 | 2026-12-01 09:07:57 |
 | Unassigned | 2026-11-12 — E05 - Cassandra e Redis | 16 | 16 | 32 / 32 | 0 | 0 | 2026-11-18 11:16:58 |
 
 Searchable material: 55 PDFs; 12 assignments.
@@ -173,7 +173,7 @@ Searchable material: 0 PDFs; 11 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-11-25 — Federico Malucelli's Personal Room-20261125 1105-1 | 22 | 22 | 131 / 186 | 0 | 55 | 2026-11-30 12:23:47 |
+| Course | 2026-11-25 — Federico Malucelli's Personal Room-20261125 1105-1 | 22 | 22 | 131 / 188 | 0 | 57 | 2026-12-01 09:08:13 |
 | Unassigned | 2026-11-25 — Federico Malucelli's Personal Room-20261125 1105-1 | 22 | 22 | 44 / 44 | 0 | 0 | 2026-11-26 08:58:56 |
 
 Searchable material: 59 PDFs; 28 assignments.
