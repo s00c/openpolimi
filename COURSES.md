@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-01T13:18:55+00:00.
+Last successful document sync: 2026-12-01T13:52:32+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -173,10 +173,10 @@ Searchable material: 0 PDFs; 11 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-11-25 — Federico Malucelli's Personal Room-20261125 1105-1 | 22 | 22 | 131 / 188 | 0 | 57 | 2026-12-01 09:08:13 |
-| Unassigned | 2026-11-25 — Federico Malucelli's Personal Room-20261125 1105-1 | 22 | 22 | 44 / 44 | 0 | 0 | 2026-11-26 08:58:56 |
+| Course | 2026-12-01 — Federico Malucelli's Personal Room-20261201 1102-1 | 23 | 23 | 134 / 191 | 0 | 57 | 2026-12-01 13:49:04 |
+| Unassigned | 2026-12-01 — Federico Malucelli's Personal Room-20261201 1102-1 | 23 | 23 | 46 / 46 | 0 | 0 | 2026-12-01 13:49:04 |
 
-Searchable material: 59 PDFs; 28 assignments.
+Searchable material: 59 PDFs; 29 assignments.
 
 ## 089181 — theoretical computer science · 2025-26
 
