@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-01T14:55:33+00:00.
+Last successful document sync: 2026-12-01T15:29:56+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -71,10 +71,10 @@ Searchable material: 10 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-11-30 — FAI2026-20-PlanningInTheRealWorldAndProblemModeling-Lanzi | 39 | 39 | 150 / 156 | 0 | 6 | 2026-11-30 13:44:43 |
-| Unassigned | 2026-11-30 — FAI2026-20-PlanningInTheRealWorldAndProblemModeling-Lanzi | 39 | 39 | 78 / 78 | 0 | 0 | 2026-11-30 13:44:43 |
+| Course | 2026-12-01 — FAI2026-20-PlanningInTheRealWorldAndProblemModeling-Amigoni | 40 | 40 | 153 / 159 | 0 | 6 | 2026-12-01 15:26:18 |
+| Unassigned | 2026-12-01 — FAI2026-20-PlanningInTheRealWorldAndProblemModeling-Amigoni | 40 | 40 | 80 / 80 | 0 | 0 | 2026-12-01 15:26:18 |
 
-Searchable material: 32 PDFs; 40 assignments.
+Searchable material: 32 PDFs; 41 assignments.
 
 ## 056892 — data mining · 2026-27
 
