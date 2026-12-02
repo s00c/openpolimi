@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-02T10:51:39+00:00.
+Last successful document sync: 2026-12-02T11:17:34+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -28,9 +28,9 @@ Searchable material: 101 PDFs; 44 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-11-26 — rossi exercises-on-architectures 0bf9e5c6f2ec6b72 | 22 | 22 | 87 / 121 | 0 | 34 | 2026-11-26 11:30:35 |
-| Elisabetta Di Nitto | 2026-10-22 — introduction-to-software-design-uml-for-software-architectures-softwar 1 | 12 | 12 | 24 / 24 | 0 | 0 | 2026-11-26 11:30:35 |
-| Matteo Rossi | 2026-11-26 — rossi exercises-on-architectures 0bf9e5c6f2ec6b72 | 10 | 10 | 20 / 20 | 0 | 0 | 2026-11-26 11:30:35 |
+| Course | 2026-12-02 — rossi exercises-on-v-v 44bb145db016fae5 | 23 | 23 | 89 / 123 | 0 | 34 | 2026-12-02 11:14:20 |
+| Elisabetta Di Nitto | 2026-10-22 — introduction-to-software-design-uml-for-software-architectures-softwar 1 | 12 | 12 | 24 / 24 | 0 | 0 | 2026-12-02 11:14:20 |
+| Matteo Rossi | 2026-12-02 — rossi exercises-on-v-v 44bb145db016fae5 | 11 | 11 | 22 / 22 | 0 | 0 | 2026-12-02 11:14:20 |
 
 Searchable material: 10 PDFs; 33 assignments.
 
