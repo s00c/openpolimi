@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-03T15:33:54+00:00.
+Last successful document sync: 2026-12-03T15:55:37+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -28,11 +28,11 @@ Searchable material: 101 PDFs; 44 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-02 — rossi exercises-on-v-v 44bb145db016fae5 | 23 | 23 | 89 / 123 | 0 | 34 | 2026-12-02 11:14:20 |
-| Elisabetta Di Nitto | 2026-10-22 — introduction-to-software-design-uml-for-software-architectures-softwar 1 | 12 | 12 | 24 / 24 | 0 | 0 | 2026-12-02 11:14:20 |
-| Matteo Rossi | 2026-12-02 — rossi exercises-on-v-v 44bb145db016fae5 | 11 | 11 | 22 / 22 | 0 | 0 | 2026-12-02 11:14:20 |
+| Course | 2026-12-03 — rossi unit-integration-and-system-testing-concolic-execution 35bd0e4836f8a72c | 24 | 24 | 92 / 126 | 0 | 34 | 2026-12-03 15:52:22 |
+| Elisabetta Di Nitto | 2026-10-22 — introduction-to-software-design-uml-for-software-architectures-softwar 1 | 12 | 12 | 24 / 24 | 0 | 0 | 2026-12-03 15:52:22 |
+| Matteo Rossi | 2026-12-03 — rossi unit-integration-and-system-testing-concolic-execution 35bd0e4836f8a72c | 12 | 12 | 24 / 24 | 0 | 0 | 2026-12-03 15:52:22 |
 
-Searchable material: 10 PDFs; 33 assignments.
+Searchable material: 10 PDFs; 34 assignments.
 
 ## 055283 — bayesian learning and montecarlo simulation · 2025-26
 
