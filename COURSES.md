@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-09T10:55:47+00:00.
+Last successful document sync: 2026-12-09T12:08:20+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -131,7 +131,7 @@ Searchable material: 4 PDFs; 3 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-01 — SMBUD - 14 - Marco Brambilla PoliMi-20261201 1507-1 | 20 | 20 | 111 / 148 | 0 | 37 | 2026-12-09 10:50:59 |
+| Course | 2026-12-01 — SMBUD - 14 - Marco Brambilla PoliMi-20261201 1507-1 | 20 | 20 | 111 / 148 | 0 | 37 | 2026-12-09 12:03:22 |
 | Unassigned | 2026-12-01 — SMBUD - 14 - Marco Brambilla PoliMi-20261201 1507-1 | 20 | 20 | 40 / 40 | 0 | 0 | 2026-12-01 20:32:10 |
 
 Searchable material: 59 PDFs; 12 assignments.
@@ -173,10 +173,10 @@ Searchable material: 0 PDFs; 11 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-02 — Federico Malucelli's Personal Room-20261202 1109-1 | 24 | 24 | 142 / 211 | 0 | 69 | 2026-12-09 09:41:21 |
+| Course | 2026-12-02 — Federico Malucelli's Personal Room-20261202 1109-1 | 24 | 24 | 144 / 215 | 0 | 71 | 2026-12-09 12:05:33 |
 | Unassigned | 2026-12-02 — Federico Malucelli's Personal Room-20261202 1109-1 | 24 | 24 | 48 / 48 | 0 | 0 | 2026-12-02 13:33:55 |
 
-Searchable material: 65 PDFs; 29 assignments.
+Searchable material: 67 PDFs; 29 assignments.
 
 ## 089181 — theoretical computer science · 2025-26
 
