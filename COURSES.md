@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-12T04:55:25+00:00.
+Last successful document sync: 2026-12-12T06:07:21+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -131,7 +131,7 @@ Searchable material: 4 PDFs; 3 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-01 — SMBUD - 14 - Marco Brambilla PoliMi-20261201 1507-1 | 20 | 20 | 111 / 148 | 0 | 37 | 2026-12-12 04:50:37 |
+| Course | 2026-12-01 — SMBUD - 14 - Marco Brambilla PoliMi-20261201 1507-1 | 20 | 20 | 111 / 148 | 0 | 37 | 2026-12-12 06:02:32 |
 | Unassigned | 2026-12-01 — SMBUD - 14 - Marco Brambilla PoliMi-20261201 1507-1 | 20 | 20 | 40 / 40 | 0 | 0 | 2026-12-01 20:32:10 |
 
 Searchable material: 59 PDFs; 12 assignments.
