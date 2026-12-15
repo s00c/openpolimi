@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-15T15:11:33+00:00.
+Last successful document sync: 2026-12-15T15:50:09+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -97,8 +97,8 @@ Searchable material: 81 PDFs; 2 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-11-24 — Hands-on on distributed constraint optimization problems | 19 | 19 | 62 / 132 | 0 | 70 | 2026-12-09 18:01:09 |
-| Unassigned | 2026-11-24 — Hands-on on distributed constraint optimization problems | 19 | 19 | 38 / 38 | 0 | 0 | 2026-11-24 15:52:28 |
+| Course | 2026-12-01 — Regret Matching | 21 | 21 | 66 / 136 | 0 | 70 | 2026-12-15 15:46:20 |
+| Unassigned | 2026-12-01 — Regret Matching | 21 | 21 | 42 / 42 | 0 | 0 | 2026-12-15 15:46:20 |
 
 Searchable material: 6 PDFs; 18 assignments.
 
@@ -131,8 +131,8 @@ Searchable material: 4 PDFs; 3 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-01 — SMBUD - 14 - Marco Brambilla PoliMi-20261201 1507-1 | 21 | 21 | 113 / 150 | 0 | 37 | 2026-12-15 15:08:44 |
-| Unassigned | 2026-12-01 — SMBUD - 14 - Marco Brambilla PoliMi-20261201 1507-1 | 21 | 21 | 42 / 42 | 0 | 0 | 2026-12-15 15:08:44 |
+| Course | 2026-12-01 — SMBUD - 14 - Marco Brambilla PoliMi-20261201 1507-1 | 22 | 22 | 115 / 152 | 0 | 37 | 2026-12-15 15:38:01 |
+| Unassigned | 2026-12-01 — SMBUD - 14 - Marco Brambilla PoliMi-20261201 1507-1 | 22 | 22 | 44 / 44 | 0 | 0 | 2026-12-15 15:38:01 |
 
 Searchable material: 59 PDFs; 12 assignments.
 
