@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-15T17:28:45+00:00.
+Last successful document sync: 2026-12-15T17:54:00+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -173,8 +173,8 @@ Searchable material: 0 PDFs; 11 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-09 — 2026-12-09 - Exercise Class - ILP and piecewise linear formulations | 25 | 25 | 149 / 220 | 0 | 71 | 2026-12-15 16:14:08 |
-| Unassigned | 2026-12-09 — 2026-12-09 - Exercise Class - ILP and piecewise linear formulations | 25 | 25 | 50 / 50 | 0 | 0 | 2026-12-15 16:14:08 |
+| Course | 2026-12-15 — Federico Malucelli's Personal Room-20261215 1103-1 | 26 | 26 | 151 / 222 | 0 | 71 | 2026-12-15 17:49:38 |
+| Unassigned | 2026-12-15 — Federico Malucelli's Personal Room-20261215 1103-1 | 26 | 26 | 52 / 52 | 0 | 0 | 2026-12-15 17:49:38 |
 
 Searchable material: 70 PDFs; 29 assignments.
 
