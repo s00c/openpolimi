@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-15T18:56:42+00:00.
+Last successful document sync: 2026-12-15T18:57:44+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -97,8 +97,8 @@ Searchable material: 81 PDFs; 2 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-15 — Exercises on multiagent learning | 23 | 23 | 70 / 140 | 0 | 70 | 2026-12-15 17:20:06 |
-| Unassigned | 2026-12-15 — Exercises on multiagent learning | 23 | 23 | 46 / 46 | 0 | 0 | 2026-12-15 17:20:06 |
+| Course | 2026-12-15 — Exercises on multiagent learning | 23 | 23 | 70 / 140 | 0 | 70 | 2026-12-15 18:56:51 |
+| Unassigned | 2026-12-15 — Exercises on multiagent learning | 23 | 23 | 46 / 46 | 0 | 0 | 2026-12-15 18:56:51 |
 
 Searchable material: 6 PDFs; 18 assignments.
 
