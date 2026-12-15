@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-15T16:18:01+00:00.
+Last successful document sync: 2026-12-15T17:28:45+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -28,9 +28,9 @@ Searchable material: 101 PDFs; 44 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-03 — rossi unit-integration-and-system-testing-concolic-execution 35bd0e4836f8a72c | 24 | 24 | 92 / 126 | 0 | 34 | 2026-12-03 15:52:22 |
+| Course | 2026-12-10 — rossi exercises-on-v-v 22190c6d52b6ddcd | 25 | 25 | 94 / 128 | 0 | 34 | 2026-12-15 16:40:22 |
 | Elisabetta Di Nitto | 2026-10-22 — introduction-to-software-design-uml-for-software-architectures-softwar 1 | 12 | 12 | 24 / 24 | 0 | 0 | 2026-12-03 15:52:22 |
-| Matteo Rossi | 2026-12-03 — rossi unit-integration-and-system-testing-concolic-execution 35bd0e4836f8a72c | 12 | 12 | 24 / 24 | 0 | 0 | 2026-12-03 15:52:22 |
+| Matteo Rossi | 2026-12-10 — rossi exercises-on-v-v 22190c6d52b6ddcd | 13 | 13 | 26 / 26 | 0 | 0 | 2026-12-15 16:40:22 |
 
 Searchable material: 10 PDFs; 34 assignments.
 
@@ -71,8 +71,8 @@ Searchable material: 10 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-04 — FAI2026-21-ExercisesOnPlanning-Lanzi | 42 | 42 | 160 / 166 | 0 | 6 | 2026-12-14 16:42:41 |
-| Unassigned | 2026-12-04 — FAI2026-21-ExercisesOnPlanning-Lanzi | 42 | 42 | 84 / 84 | 0 | 0 | 2026-12-05 03:25:49 |
+| Course | 2026-12-11 — FAI2026-21-Uncertainty-Lanzi | 44 | 44 | 164 / 172 | 0 | 8 | 2026-12-15 17:03:39 |
+| Unassigned | 2026-12-11 — FAI2026-21-Uncertainty-Lanzi | 44 | 44 | 88 / 90 | 0 | 2 | 2026-12-15 17:03:39 |
 
 Searchable material: 35 PDFs; 41 assignments.
 
@@ -97,8 +97,8 @@ Searchable material: 81 PDFs; 2 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-02 — Nash-Q learning | 22 | 22 | 68 / 138 | 0 | 70 | 2026-12-15 16:00:17 |
-| Unassigned | 2026-12-02 — Nash-Q learning | 22 | 22 | 44 / 44 | 0 | 0 | 2026-12-15 16:00:17 |
+| Course | 2026-12-15 — Exercises on multiagent learning | 23 | 23 | 70 / 140 | 0 | 70 | 2026-12-15 17:20:06 |
+| Unassigned | 2026-12-15 — Exercises on multiagent learning | 23 | 23 | 46 / 46 | 0 | 0 | 2026-12-15 17:20:06 |
 
 Searchable material: 6 PDFs; 18 assignments.
 
