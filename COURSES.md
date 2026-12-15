@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-15T15:50:09+00:00.
+Last successful document sync: 2026-12-15T16:18:01+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -97,8 +97,8 @@ Searchable material: 81 PDFs; 2 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-01 — Regret Matching | 21 | 21 | 66 / 136 | 0 | 70 | 2026-12-15 15:46:20 |
-| Unassigned | 2026-12-01 — Regret Matching | 21 | 21 | 42 / 42 | 0 | 0 | 2026-12-15 15:46:20 |
+| Course | 2026-12-02 — Nash-Q learning | 22 | 22 | 68 / 138 | 0 | 70 | 2026-12-15 16:00:17 |
+| Unassigned | 2026-12-02 — Nash-Q learning | 22 | 22 | 44 / 44 | 0 | 0 | 2026-12-15 16:00:17 |
 
 Searchable material: 6 PDFs; 18 assignments.
 
@@ -173,8 +173,8 @@ Searchable material: 0 PDFs; 11 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-02 — Federico Malucelli's Personal Room-20261202 1109-1 | 24 | 24 | 147 / 218 | 0 | 71 | 2026-12-11 13:16:06 |
-| Unassigned | 2026-12-02 — Federico Malucelli's Personal Room-20261202 1109-1 | 24 | 24 | 48 / 48 | 0 | 0 | 2026-12-02 13:33:55 |
+| Course | 2026-12-09 — 2026-12-09 - Exercise Class - ILP and piecewise linear formulations | 25 | 25 | 149 / 220 | 0 | 71 | 2026-12-15 16:14:08 |
+| Unassigned | 2026-12-09 — 2026-12-09 - Exercise Class - ILP and piecewise linear formulations | 25 | 25 | 50 / 50 | 0 | 0 | 2026-12-15 16:14:08 |
 
 Searchable material: 70 PDFs; 29 assignments.
 
