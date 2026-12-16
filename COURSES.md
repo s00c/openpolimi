@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-16T05:17:24+00:00.
+Last successful document sync: 2026-12-16T06:21:05+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -71,8 +71,8 @@ Searchable material: 10 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-11 — FAI2026-21-Uncertainty-Lanzi | 44 | 44 | 164 / 172 | 0 | 8 | 2026-12-16 04:14:26 |
-| Unassigned | 2026-12-11 — FAI2026-21-Uncertainty-Lanzi | 44 | 44 | 88 / 90 | 0 | 2 | 2026-12-16 04:14:26 |
+| Course | 2026-12-11 — FAI2026-21-Uncertainty-Lanzi | 44 | 44 | 164 / 172 | 0 | 8 | 2026-12-16 05:18:20 |
+| Unassigned | 2026-12-11 — FAI2026-21-Uncertainty-Lanzi | 44 | 44 | 88 / 90 | 0 | 2 | 2026-12-16 05:18:20 |
 
 Searchable material: 35 PDFs; 41 assignments.
 
@@ -131,7 +131,7 @@ Searchable material: 4 PDFs; 3 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-01 — SMBUD - 14 - Marco Brambilla PoliMi-20261201 1507-1 | 22 | 22 | 115 / 152 | 0 | 37 | 2026-12-16 05:15:59 |
+| Course | 2026-12-01 — SMBUD - 14 - Marco Brambilla PoliMi-20261201 1507-1 | 22 | 22 | 115 / 152 | 0 | 37 | 2026-12-16 06:19:40 |
 | Unassigned | 2026-12-01 — SMBUD - 14 - Marco Brambilla PoliMi-20261201 1507-1 | 22 | 22 | 44 / 44 | 0 | 0 | 2026-12-15 15:38:01 |
 
 Searchable material: 59 PDFs; 12 assignments.
