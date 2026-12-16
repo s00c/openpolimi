@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-16T10:17:25+00:00.
+Last successful document sync: 2026-12-16T10:44:18+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -71,8 +71,8 @@ Searchable material: 10 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Amigoni | 45 | 45 | 166 / 174 | 0 | 8 | 2026-12-16 09:09:01 |
-| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Amigoni | 45 | 45 | 90 / 92 | 0 | 2 | 2026-12-16 09:09:01 |
+| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 168 / 176 | 0 | 8 | 2026-12-16 10:38:30 |
+| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 92 / 94 | 0 | 2 | 2026-12-16 10:38:30 |
 
 Searchable material: 35 PDFs; 41 assignments.
 
