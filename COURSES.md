@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-16T08:30:32+00:00.
+Last successful document sync: 2026-12-16T08:42:53+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -71,8 +71,8 @@ Searchable material: 10 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-11 — FAI2026-21-Uncertainty-Lanzi | 44 | 44 | 164 / 172 | 0 | 8 | 2026-12-16 07:27:05 |
-| Unassigned | 2026-12-11 — FAI2026-21-Uncertainty-Lanzi | 44 | 44 | 88 / 90 | 0 | 2 | 2026-12-16 07:27:05 |
+| Course | 2026-12-11 — FAI2026-21-Uncertainty-Lanzi | 44 | 44 | 164 / 172 | 0 | 8 | 2026-12-16 08:31:42 |
+| Unassigned | 2026-12-11 — FAI2026-21-Uncertainty-Lanzi | 44 | 44 | 88 / 90 | 0 | 2 | 2026-12-16 08:31:42 |
 
 Searchable material: 35 PDFs; 41 assignments.
 
@@ -97,8 +97,8 @@ Searchable material: 81 PDFs; 2 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-15 — Exercises on multiagent learning | 23 | 23 | 70 / 140 | 0 | 70 | 2026-12-15 18:56:51 |
-| Unassigned | 2026-12-15 — Exercises on multiagent learning | 23 | 23 | 46 / 46 | 0 | 0 | 2026-12-15 18:56:51 |
+| Course | 2026-12-16 — Evolutionary game theory and its connection with multi-agent learning (from last year) | 24 | 24 | 72 / 142 | 0 | 70 | 2026-12-16 08:40:03 |
+| Unassigned | 2026-12-16 — Evolutionary game theory and its connection with multi-agent learning (from last year) | 24 | 24 | 48 / 48 | 0 | 0 | 2026-12-16 08:40:03 |
 
 Searchable material: 6 PDFs; 18 assignments.
 
