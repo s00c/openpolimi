@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-18T12:39:29+00:00.
+Last successful document sync: 2026-12-18T12:53:31+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -28,9 +28,9 @@ Searchable material: 101 PDFs; 44 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-10 — rossi exercises-on-v-v 22190c6d52b6ddcd | 25 | 25 | 94 / 128 | 0 | 34 | 2026-12-15 16:40:22 |
-| Elisabetta Di Nitto | 2026-10-22 — introduction-to-software-design-uml-for-software-architectures-softwar 1 | 12 | 12 | 24 / 24 | 0 | 0 | 2026-12-03 15:52:22 |
-| Matteo Rossi | 2026-12-10 — rossi exercises-on-v-v 22190c6d52b6ddcd | 13 | 13 | 26 / 26 | 0 | 0 | 2026-12-15 16:40:22 |
+| Course | 2026-12-17 — rossi fuzz-testing-project-management 90ded7451bb8697b | 26 | 26 | 96 / 130 | 0 | 34 | 2026-12-18 12:49:48 |
+| Elisabetta Di Nitto | 2026-10-22 — introduction-to-software-design-uml-for-software-architectures-softwar 1 | 12 | 12 | 24 / 24 | 0 | 0 | 2026-12-18 12:49:48 |
+| Matteo Rossi | 2026-12-17 — rossi fuzz-testing-project-management 90ded7451bb8697b | 14 | 14 | 28 / 28 | 0 | 0 | 2026-12-18 12:49:48 |
 
 Searchable material: 10 PDFs; 34 assignments.
 
@@ -71,8 +71,8 @@ Searchable material: 10 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 168 / 176 | 0 | 8 | 2026-12-18 11:36:42 |
-| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 92 / 94 | 0 | 2 | 2026-12-18 11:36:42 |
+| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 168 / 176 | 0 | 8 | 2026-12-18 12:40:40 |
+| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 92 / 94 | 0 | 2 | 2026-12-18 12:40:40 |
 
 Searchable material: 35 PDFs; 41 assignments.
 
