@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-21T20:04:21+00:00.
+Last successful document sync: 2026-12-21T21:08:19+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -71,8 +71,8 @@ Searchable material: 10 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 168 / 176 | 0 | 8 | 2026-12-21 19:01:24 |
-| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 92 / 94 | 0 | 2 | 2026-12-21 19:01:24 |
+| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 168 / 176 | 0 | 8 | 2026-12-21 20:05:27 |
+| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 92 / 94 | 0 | 2 | 2026-12-21 20:05:27 |
 
 Searchable material: 35 PDFs; 41 assignments.
 
@@ -131,7 +131,7 @@ Searchable material: 4 PDFs; 3 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-17 — Spark Ettori 17-12-2026 | 23 | 23 | 117 / 154 | 0 | 37 | 2026-12-21 20:02:58 |
+| Course | 2026-12-17 — Spark Ettori 17-12-2026 | 23 | 23 | 117 / 154 | 0 | 37 | 2026-12-21 21:06:57 |
 | Unassigned | 2026-12-17 — Spark Ettori 17-12-2026 | 23 | 23 | 46 / 46 | 0 | 0 | 2026-12-18 16:04:30 |
 
 Searchable material: 59 PDFs; 12 assignments.
