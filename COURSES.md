@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-22T10:38:31+00:00.
+Last successful document sync: 2026-12-22T10:53:34+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -71,8 +71,8 @@ Searchable material: 10 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 168 / 176 | 0 | 8 | 2026-12-22 09:24:58 |
-| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 92 / 94 | 0 | 2 | 2026-12-22 09:24:58 |
+| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 168 / 176 | 0 | 8 | 2026-12-22 10:39:37 |
+| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 92 / 94 | 0 | 2 | 2026-12-22 10:39:37 |
 
 Searchable material: 35 PDFs; 41 assignments.
 
@@ -97,8 +97,8 @@ Searchable material: 81 PDFs; 2 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-16 — Evolutionary game theory and its connection with multi-agent learning (from last year) | 24 | 24 | 73 / 143 | 0 | 70 | 2026-12-22 10:35:45 |
-| Unassigned | 2026-12-16 — Evolutionary game theory and its connection with multi-agent learning (from last year) | 24 | 24 | 48 / 48 | 0 | 0 | 2026-12-16 08:40:03 |
+| Course | 2026-12-22 — Agentic Artificial Intelligence | 25 | 25 | 75 / 145 | 0 | 70 | 2026-12-22 10:50:10 |
+| Unassigned | 2026-12-22 — Agentic Artificial Intelligence | 25 | 25 | 50 / 50 | 0 | 0 | 2026-12-22 10:50:10 |
 
 Searchable material: 7 PDFs; 18 assignments.
 
