@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-22T09:23:51+00:00.
+Last successful document sync: 2026-12-22T10:38:31+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -71,8 +71,8 @@ Searchable material: 10 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 168 / 176 | 0 | 8 | 2026-12-22 08:19:39 |
-| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 92 / 94 | 0 | 2 | 2026-12-22 08:19:39 |
+| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 168 / 176 | 0 | 8 | 2026-12-22 09:24:58 |
+| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 92 / 94 | 0 | 2 | 2026-12-22 09:24:58 |
 
 Searchable material: 35 PDFs; 41 assignments.
 
@@ -97,10 +97,10 @@ Searchable material: 81 PDFs; 2 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-16 — Evolutionary game theory and its connection with multi-agent learning (from last year) | 24 | 24 | 72 / 142 | 0 | 70 | 2026-12-16 08:40:03 |
+| Course | 2026-12-16 — Evolutionary game theory and its connection with multi-agent learning (from last year) | 24 | 24 | 73 / 143 | 0 | 70 | 2026-12-22 10:35:45 |
 | Unassigned | 2026-12-16 — Evolutionary game theory and its connection with multi-agent learning (from last year) | 24 | 24 | 48 / 48 | 0 | 0 | 2026-12-16 08:40:03 |
 
-Searchable material: 6 PDFs; 18 assignments.
+Searchable material: 7 PDFs; 18 assignments.
 
 ## 056895 — streaming data analytics · 2025-26
 
@@ -131,7 +131,7 @@ Searchable material: 4 PDFs; 3 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-17 — Spark Ettori 17-12-2026 | 23 | 23 | 117 / 154 | 0 | 37 | 2026-12-22 09:20:58 |
+| Course | 2026-12-17 — Spark Ettori 17-12-2026 | 23 | 23 | 117 / 154 | 0 | 37 | 2026-12-22 10:36:05 |
 | Unassigned | 2026-12-17 — Spark Ettori 17-12-2026 | 23 | 23 | 46 / 46 | 0 | 0 | 2026-12-18 16:04:30 |
 
 Searchable material: 59 PDFs; 12 assignments.
@@ -173,8 +173,8 @@ Searchable material: 0 PDFs; 11 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-15 — Federico Malucelli's Personal Room-20261215 1103-1 | 26 | 26 | 153 / 224 | 0 | 71 | 2026-12-22 09:21:16 |
-| Unassigned | 2026-12-15 — Federico Malucelli's Personal Room-20261215 1103-1 | 26 | 26 | 52 / 52 | 0 | 0 | 2026-12-15 17:49:38 |
+| Course | 2026-12-21 — 2026-12-21 - Lab session 3 | 27 | 27 | 155 / 226 | 0 | 71 | 2026-12-22 09:34:18 |
+| Unassigned | 2026-12-21 — 2026-12-21 - Lab session 3 | 27 | 27 | 54 / 54 | 0 | 0 | 2026-12-22 09:34:18 |
 
 Searchable material: 72 PDFs; 29 assignments.
 
