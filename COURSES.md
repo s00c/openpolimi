@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-23T13:06:22+00:00.
+Last successful document sync: 2026-12-23T13:41:52+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -71,8 +71,8 @@ Searchable material: 10 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 168 / 176 | 0 | 8 | 2026-12-23 12:02:54 |
-| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 92 / 94 | 0 | 2 | 2026-12-23 12:02:54 |
+| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 168 / 176 | 0 | 8 | 2026-12-23 13:07:39 |
+| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 92 / 94 | 0 | 2 | 2026-12-23 13:07:39 |
 
 Searchable material: 35 PDFs; 41 assignments.
 
@@ -173,8 +173,8 @@ Searchable material: 0 PDFs; 11 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-22 — 2026-12-09 - Exercise Class - Branch-and-bound and disunctive formulations | 28 | 28 | 157 / 228 | 0 | 71 | 2026-12-22 12:28:44 |
-| Unassigned | 2026-12-22 — 2026-12-09 - Exercise Class - Branch-and-bound and disunctive formulations | 28 | 28 | 56 / 56 | 0 | 0 | 2026-12-22 12:28:44 |
+| Course | 2026-12-23 — 2026-12-23 Heuristics, greedy, local search and TSP | 29 | 29 | 159 / 230 | 0 | 71 | 2026-12-23 13:37:09 |
+| Unassigned | 2026-12-23 — 2026-12-23 Heuristics, greedy, local search and TSP | 29 | 29 | 58 / 58 | 0 | 0 | 2026-12-23 13:37:09 |
 
 Searchable material: 72 PDFs; 29 assignments.
 
