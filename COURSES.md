@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-23T14:45:00+00:00.
+Last successful document sync: 2026-12-23T16:00:02+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -28,9 +28,9 @@ Searchable material: 101 PDFs; 44 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-17 — rossi fuzz-testing-project-management 90ded7451bb8697b | 26 | 26 | 99 / 134 | 0 | 35 | 2026-12-21 20:02:08 |
+| Course | 2026-12-23 — rossi project-management ec86f1c3ca7b6ea4 | 27 | 27 | 101 / 136 | 0 | 35 | 2026-12-23 14:55:11 |
 | Elisabetta Di Nitto | 2026-10-22 — introduction-to-software-design-uml-for-software-architectures-softwar 1 | 12 | 12 | 24 / 24 | 0 | 0 | 2026-12-18 12:49:48 |
-| Matteo Rossi | 2026-12-17 — rossi fuzz-testing-project-management 90ded7451bb8697b | 14 | 14 | 28 / 28 | 0 | 0 | 2026-12-18 12:49:48 |
+| Matteo Rossi | 2026-12-23 — rossi project-management ec86f1c3ca7b6ea4 | 15 | 15 | 30 / 30 | 0 | 0 | 2026-12-23 14:55:11 |
 
 Searchable material: 13 PDFs; 34 assignments.
 
@@ -71,8 +71,8 @@ Searchable material: 10 PDFs; 7 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 168 / 176 | 0 | 8 | 2026-12-23 13:07:39 |
-| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 92 / 94 | 0 | 2 | 2026-12-23 13:07:39 |
+| Course | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 168 / 176 | 0 | 8 | 2026-12-23 14:46:16 |
+| Unassigned | 2026-12-16 — FAI2026-23-SimulatedExam-Lanzi | 46 | 46 | 92 / 94 | 0 | 2 | 2026-12-23 14:46:16 |
 
 Searchable material: 35 PDFs; 41 assignments.
 
@@ -131,7 +131,7 @@ Searchable material: 4 PDFs; 3 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-17 — Spark Ettori 17-12-2026 | 23 | 23 | 119 / 156 | 0 | 37 | 2026-12-23 14:44:04 |
+| Course | 2026-12-17 — Spark Ettori 17-12-2026 | 23 | 23 | 119 / 156 | 0 | 37 | 2026-12-23 15:57:01 |
 | Unassigned | 2026-12-17 — Spark Ettori 17-12-2026 | 23 | 23 | 46 / 46 | 0 | 0 | 2026-12-18 16:04:30 |
 
 Searchable material: 61 PDFs; 12 assignments.
