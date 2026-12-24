@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2026-12-24T11:09:13+00:00.
+Last successful document sync: 2026-12-24T11:12:35+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -28,9 +28,9 @@ Searchable material: 101 PDFs; 44 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-23 — rossi project-management ec86f1c3ca7b6ea4 | 27 | 27 | 101 / 136 | 0 | 35 | 2026-12-23 14:55:11 |
-| Elisabetta Di Nitto | 2026-10-22 — introduction-to-software-design-uml-for-software-architectures-softwar 1 | 12 | 12 | 24 / 24 | 0 | 0 | 2026-12-18 12:49:48 |
-| Matteo Rossi | 2026-12-23 — rossi project-management ec86f1c3ca7b6ea4 | 15 | 15 | 30 / 30 | 0 | 0 | 2026-12-23 14:55:11 |
+| Course | 2026-12-23 — rossi project-management ec86f1c3ca7b6ea4 | 27 | 27 | 101 / 136 | 0 | 35 | 2026-12-24 11:09:49 |
+| Elisabetta Di Nitto | 2026-10-22 — introduction-to-software-design-uml-for-software-architectures-softwar 1 | 12 | 12 | 24 / 24 | 0 | 0 | 2026-12-24 11:09:49 |
+| Matteo Rossi | 2026-12-23 — rossi project-management ec86f1c3ca7b6ea4 | 15 | 15 | 30 / 30 | 0 | 0 | 2026-12-24 11:09:49 |
 
 Searchable material: 13 PDFs; 34 assignments.
 
