@@ -1,7 +1,7 @@
 # Course availability
 
 Generated from the files and search index on the OpenPolimi VM.
-Last successful document sync: 2027-01-01T16:09:23+00:00.
+Last successful document sync: 2027-01-01T17:22:15+00:00.
 Updated automatically after a successful document sync. Code deployments do not update this page.
 
 Dates are UTC. “Last file change” is the source file modification date, not a check against WeBeep.
@@ -131,7 +131,7 @@ Searchable material: 4 PDFs; 3 assignments.
 
 | Scope | Latest searchable lesson | Notes | Transcripts | Searchable / present files | Pending | Other | Last file change (UTC) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Course | 2026-12-17 — Spark Ettori 17-12-2026 | 24 | 24 | 121 / 158 | 0 | 37 | 2027-01-01 16:04:30 |
+| Course | 2026-12-17 — Spark Ettori 17-12-2026 | 24 | 24 | 121 / 158 | 0 | 37 | 2027-01-01 17:17:22 |
 | Unassigned | 2026-12-17 — Spark Ettori 17-12-2026 | 24 | 24 | 48 / 48 | 0 | 0 | 2026-12-24 11:05:05 |
 
 Searchable material: 61 PDFs; 12 assignments.
